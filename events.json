@@ -1,0 +1,13 @@
+{
+  "onset": {
+    "Description": "Trigger onset from the original BDF Status channel, relative to file start.",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Point marker; duration set to zero.",
+    "Units": "s"
+  },
+  "value": {
+    "Description": "Status-channel transition code decoded by MNE find_events with uint_cast=True (unsigned 16-bit); code meanings are not documented upstream."
+  }
+}

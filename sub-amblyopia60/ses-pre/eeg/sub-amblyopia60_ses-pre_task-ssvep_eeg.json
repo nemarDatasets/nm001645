@@ -1,0 +1,20 @@
+{
+  "TaskName": "ssvep",
+  "TaskDescription": "Steady-state visual evoked potentials elicited by a grating reversing at six reversals per second, as described in the source paper.",
+  "SamplingFrequency": 2048.0,
+  "PowerLineFrequency": "n/a",
+  "EEGChannelCount": 64,
+  "MiscChannelCount": 8,
+  "TriggerChannelCount": 1,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "EEGReference": "n/a",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "10-20",
+  "SoftwareFilters": "n/a",
+  "Manufacturer": "BioSemi",
+  "ManufacturersModelName": "ActiveTwo",
+  "RecordingDuration": 67.0,
+  "RecordingType": "continuous"
+}

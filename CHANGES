@@ -1,0 +1,2 @@
+1.0.0 2026-12-15
+  - Initial BIDS conversion of all 148 raw SSVEP BDF recordings from https://doi.org/10.6084/m9.figshare.30404914.v4 (version 4), preserving cohort and follow-up identity, signal samples and trigger values; source identifiers and dates removed from headers.
