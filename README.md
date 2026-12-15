@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001645-blue)](https://doi.org/10.82901/nemar.nm001645)
+
 This dataset contains raw SSVEP EEG recordings from 104 participants across 148 baseline and follow-up recordings, converted from S2VEEG Figshare version 4 into BIDS.
 
 # Steady-State Visual-Evoked EEG Dataset for Visual Function Assessment via Biomarker Extraction
