@@ -1,0 +1,75 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Qilin Li": {
+      "orcid": "0000-0003-3357-7116"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.30404914.v4",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41597-026-07517-4",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001645",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001645",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Steady-State Visual-Evoked EEG Dataset for Visual Function Assessment via Biomarker Extraction",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "3.97 GB (149 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "description": "Raw steady-state visual evoked potential (SSVEP) EEG recordings from 104 participants (148 baseline and follow-up recordings) including normal controls, patients with amblyopia, and patients with intermittent exotropia (IXT), before and after treatment. The data were converted to BIDS from a Figshare release and are intended for visual function assessment through biomarker extraction. Recordings use a grating contrast-reversal paradigm with 64-channel scalp EEG and a status trigger channel.",
+  "methods_description": "64-channel scalp EEG plus eight EXG auxiliary channels and a Status trigger channel were recorded in BDF format at 2048 Hz during a grating contrast-reversal SSVEP paradigm. Events were extracted from Status channel transitions using MNE find_events. Signal data are unprocessed, with no filtering, re-referencing, or ICA applied.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "steady-state visual evoked potentials"
+    },
+    {
+      "term": "Amblyopia",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000550"
+    },
+    {
+      "term": "Exotropia",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005099"
+    },
+    {
+      "term": "visual function"
+    },
+    {
+      "term": "biomarkers"
+    }
+  ],
+  "source_hash": "ef561dc9e5277a57cc22bc8357c91fdd553ff6e95121c19f89669e6f825cceee"
+}
