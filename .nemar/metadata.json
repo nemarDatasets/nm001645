@@ -1,11 +1,53 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Steady-State Visual-Evoked EEG Dataset for Visual Function Assessment via Biomarker Extraction",
+  "description": "This dataset provides raw steady-state visual-evoked potential (SSVEP) EEG recordings from 104 participants across 148 baseline and follow-up sessions. Cohorts include normal controls, patients with amblyopia, and patients with intermittent exotropia (IXT), recorded before and after treatment. It was designed to support visual function assessment through biomarker extraction, and is converted to BIDS from the Figshare release.",
+  "methods_description": "SSVEP EEG was recorded with a 64-channel scalp montage plus eight EXG auxiliary channels and a Status trigger channel at 2048 Hz in BDF format. The paradigm used grating contrast reversal. Events were extracted from transitions in the Status channel. The recordings are unprocessed, with no re-referencing, filtering, or ICA applied.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Qilin Li": {
       "orcid": "0000-0003-3357-7116"
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "steady-state visual evoked potentials"
+    },
+    {
+      "term": "Amblyopia",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000550"
+    },
+    {
+      "term": "Exotropia",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005099"
+    },
+    {
+      "term": "Evoked Potentials, Visual",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005071"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "intermittent exotropia"
+    },
+    {
+      "term": "visual function"
+    },
+    {
+      "term": "biomarker"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.30404914.v4",
@@ -28,14 +70,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Steady-State Visual-Evoked EEG Dataset for Visual Function Assessment via Biomarker Extraction",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "3.97 GB (149 files)"
   ],
@@ -43,33 +82,8 @@
     ".bdf",
     ".json",
     ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "description": "Raw steady-state visual evoked potential (SSVEP) EEG recordings from 104 participants (148 baseline and follow-up recordings) including normal controls, patients with amblyopia, and patients with intermittent exotropia (IXT), before and after treatment. The data were converted to BIDS from a Figshare release and are intended for visual function assessment through biomarker extraction. Recordings use a grating contrast-reversal paradigm with 64-channel scalp EEG and a status trigger channel.",
-  "methods_description": "64-channel scalp EEG plus eight EXG auxiliary channels and a Status trigger channel were recorded in BDF format at 2048 Hz during a grating contrast-reversal SSVEP paradigm. Events were extracted from Status channel transitions using MNE find_events. Signal data are unprocessed, with no filtering, re-referencing, or ICA applied.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "steady-state visual evoked potentials"
-    },
-    {
-      "term": "Amblyopia",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000550"
-    },
-    {
-      "term": "Exotropia",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005099"
-    },
-    {
-      "term": "visual function"
-    },
-    {
-      "term": "biomarkers"
-    }
-  ],
-  "source_hash": "ef561dc9e5277a57cc22bc8357c91fdd553ff6e95121c19f89669e6f825cceee"
+  "source_hash": "323af1363cff443b4b92916a4a7287283d884739b9d428fc4b0cd12db6235ece"
 }
